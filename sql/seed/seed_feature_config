@@ -1,0 +1,2 @@
+INSERT INTO mdm_config.feature_config VALUES
+('SITE','name_similarity','string_sim',array('site_name'),'jaro',0.8,true,'v1');
