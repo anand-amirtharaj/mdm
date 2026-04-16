@@ -1,0 +1,12 @@
+bundle:
+  name: ubix_mdm_platform
+
+resources:
+  jobs:
+    mdm_pipeline_job:
+      name: mdm_pipeline_job
+      tasks:
+        - task_key: run_pipeline
+          python_wheel_task:
+            package_name: ubix-mdm-platform
+            entry_point: mdm_framework.pipeline.mdm_pipeline
